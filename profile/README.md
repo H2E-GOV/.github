@@ -2,8 +2,6 @@
 
 Bem-vindo à organização de código do **H2E**. Aqui ficam os repositórios do site e das ferramentas digitais ligadas à **Escola Nacional de Hip-Hop**.
 
-🌐 **Site:** [https://www.gov.br/mec/pt-br/escola-do-hip-hop](https://www.gov.br/mec/pt-br/escola-do-hip-hop)
-
 ## O que é o H2E?
 
 A Escola Nacional de Hip-Hop (H2E) é um programa do Ministério da Educação, instituído pela Portaria MEC nº 297, de 31 de março de 2026. Seu objetivo é levar as culturas e pedagogias do hip-hop (rima, grafite, breaking, discotecagem e os saberes das periferias) para o currículo da educação básica, com formação continuada de professores e valorização dos coletivos do movimento.
