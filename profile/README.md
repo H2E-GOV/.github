@@ -16,13 +16,11 @@ Este espaço reúne o código-fonte do projeto digital do H2E. Todo o desenvolvi
 
 | Repositório | Descrição |
 |---|---|
-| [`nome-do-repo`](link) | [Descreva aqui] |
-
-## Tecnologias
-
-[Liste as tecnologias usadas, por exemplo: HTML, CSS, JavaScript, React, etc.]
+| [`h2e`](https://github.com/H2E-GOV/h2e) | App da Escola Nacional de Hip-Hop (mobile e API) |
 
 ## Contato
+
+📧 [devjoaoroberto@gmail.com](mailto:devjoaoroberto@gmail.com)
 
 ---
 
